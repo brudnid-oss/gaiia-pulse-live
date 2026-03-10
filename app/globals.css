@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0f;
+  --foreground: #fafafa;
+}
+
+.light {
+  --background: #fafafa;
+  --foreground: #0a0a0f;
+}
+
+html {
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Light mode overrides */
+html:not(.dark) body {
+  background: #f8f9fa;
+  color: #18181b;
+}
+
+html:not(.dark) .bg-zinc-950\/80 {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+html:not(.dark) .bg-zinc-900\/50 {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+html:not(.dark) .border-zinc-800 {
+  border-color: #e4e4e7;
+}
+
+html:not(.dark) .border-zinc-700 {
+  border-color: #d4d4d8;
+}
+
+html:not(.dark) .text-zinc-100 {
+  color: #18181b;
+}
+
+html:not(.dark) .text-zinc-200 {
+  color: #27272a;
+}
+
+html:not(.dark) .text-zinc-300 {
+  color: #3f3f46;
+}
+
+html:not(.dark) .text-zinc-400 {
+  color: #52525b;
+}
+
+html:not(.dark) .text-zinc-500 {
+  color: #71717a;
+}
+
+html:not(.dark) .text-zinc-600 {
+  color: #a1a1aa;
+}
+
+html:not(.dark) .bg-zinc-800 {
+  background-color: #e4e4e7;
+}
+
+html:not(.dark) .bg-zinc-800\/80 {
+  background-color: rgba(228, 228, 231, 0.8);
+}
+
+/* Recharts tooltip light mode */
+html:not(.dark) .recharts-default-tooltip {
+  background-color: #fff !important;
+  border-color: #e4e4e7 !important;
+}
+
+/* Mapbox popup dark theme */
+.mapboxgl-popup-content {
+  background: #18181b !important;
+  border: 1px solid #3f3f46 !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5) !important;
+  color: #e4e4e7 !important;
+}
+
+.mapboxgl-popup-tip {
+  border-top-color: #18181b !important;
+}
+
+.mapboxgl-popup-close-button {
+  color: #71717a !important;
+  font-size: 16px !important;
+  padding: 4px 8px !important;
+}
+
+.mapboxgl-popup-close-button:hover {
+  color: #fafafa !important;
+  background: transparent !important;
+}
+
+/* Mapbox controls dark theme */
+.mapboxgl-ctrl-group {
+  background: #18181b !important;
+  border: 1px solid #3f3f46 !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.mapboxgl-ctrl-group button {
+  background: transparent !important;
+  border-color: #3f3f46 !important;
+}
+
+.mapboxgl-ctrl-group button + button {
+  border-top: 1px solid #3f3f46 !important;
+}
+
+.mapboxgl-ctrl-group button:hover {
+  background: #27272a !important;
+}
+
+.mapboxgl-ctrl-icon {
+  filter: invert(1) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
